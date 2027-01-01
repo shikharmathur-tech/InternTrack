@@ -1,0 +1,17 @@
+{
+  "name": "interntrack",
+  "version": "1.0.0",
+  "description": "A simple REST API for tracking internship applications",
+  "license": "ISC",
+  "author": "Shikhar Mathur",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.15"
+  }
+}
